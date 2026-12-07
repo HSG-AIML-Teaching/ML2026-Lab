@@ -42,30 +42,8 @@ This table lists all lab session and coding challenge session incl. the launcher
 | Mon, Nov. 16            | **Lab 6**   | Attention              | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_6/gpt.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_6%2Fgpt.ipynb) |
 | Mon, Nov. 23            | **Lab 7**   | K-Means, EM Clustering & Iris               | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_7/unsupervised.ipynb)  | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_7%2unsupervised.ipynb)  |
 | Mon, Nov. 30           | **Lab 8**   | Autoencoder (Anomaly Detection on tabular data)  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_8/lab_08.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_8%2Flab_08.ipynb) |
-| Mon, Dec. 7            | **Lab 9**   | Transfer Learning & SSL  | - | - |
+| Mon, Dec. 7            | **Lab 9**   | Transfer Learning & SSL  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_9/lab_09_transfer_ssl.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_9%2lab_09_transfer_ssl.ipynb) |
 | Mon, Dec. 14            | **CC  3**   | Coding Challenge (Final Session)                             | - | - |
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_2/lab_2_notebook.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_2%2Flab_2_notebook.ipynb)|-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_3/lab_03-pytorch_intro.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_3%2Flab_03-pytorch_intro.ipynb)|-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_3/lab_03_mlp_example.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_3%2Flab_03_mlp_example.ipynb)|-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_4/lab_04_custom_datasets.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_4%2Flab_04_custom_datasets.ipynb) |-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_4/lab_04_cnn.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_4%2Flab_04_cnn.ipynb) |-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_5/lab_05_text-generation.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_5%2Flab_05_text-generation.ipynb) |-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_5/lab_05_stock-price[extra].ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_5%2Flab_05_stock-price[extra].ipynb) |-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_6/gpt.ipynb)  | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_6%2gpt.ipynb) |-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_7/unsupervised.ipynb)  | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_7%2unsupervised.ipynb)  |-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_8/lab_08.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_8%2lab_08.ipynb) |-->
-
-<!-- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HSG-AIML-Teaching/ML2026-Lab/blob/main/lab_9/lab_09_transfer_ssl.ipynb) | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HSG-AIML-Teaching/ML2026-Lab/main?filepath=lab_9%2lab_09_transfer_ssl.ipynb) |-->
 
 ## How To Run the Course Code Lab Notebooks
 
